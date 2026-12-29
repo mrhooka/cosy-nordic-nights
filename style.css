@@ -1,0 +1,36 @@
+:root{--night:#0e171c;--forest:#0a1115;--dusk:#1b2b33;--snow:#e6ebe8;--mist:#a3b3b5;--window:#f0b465}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--snow);font:1.0625rem/1.7 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+a{color:var(--window);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--window);outline-offset:4px;border-radius:2px}
+.wrap{max-width:42rem;margin:auto;padding:0 1.5rem}
+nav{position:absolute;z-index:2;inset:0 0 auto;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;justify-content:space-between;max-width:72rem;margin:auto;padding:1.5rem;font-size:1rem}
+nav a{color:var(--snow);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav span{display:flex;gap:1.5rem}
+.hero{position:relative;min-height:min(46rem,92vh);padding:8.5rem 0 17rem;background:linear-gradient(#0c151b,#1b2f39 78%,#2b444d);overflow:hidden}
+.hero .inner{position:relative;z-index:1;max-width:72rem;margin:auto;padding:0 1.5rem}
+h1{margin:0;max-width:13ch;font-size:clamp(2.6rem,7.4vw,5.2rem);font-weight:400;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.hero p{max-width:33rem;margin:1.5rem 0 2rem;color:#c9d4d3;font-size:1.2rem}
+.button{display:inline-block;padding:.75rem 1.4rem;border-radius:.4rem;background:var(--window);color:#1d1408;text-decoration:none}
+.button:hover{background:#f7c684}
+.hero svg{position:absolute;left:50%;bottom:-1px;width:max(100%,75rem);transform:translateX(-50%);display:block}
+main{padding:4.5rem 0 5rem}
+h2{margin:3rem 0 .6rem;font-size:1.55rem;font-weight:400;line-height:1.25}
+main .wrap>h2:first-child{margin-top:0}
+p,li{overflow-wrap:break-word}
+li{margin:.45rem 0;padding-left:.25rem}
+ul{padding-left:1.2rem}
+li::marker{color:var(--window)}
+.page{padding-top:8rem}
+.page h1{max-width:none;font-size:clamp(2.2rem,6vw,3.4rem)}
+.page h1+p{color:var(--mist);margin:.75rem 0 2.5rem}
+.page h2{margin-top:2.4rem}
+footer{background:var(--forest);padding:2.25rem 0;color:var(--mist);font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+footer a{color:var(--snow)}
+@keyframes glow{50%{opacity:.72}}
+.window{animation:glow 5s ease-in-out infinite}
+@media(max-width:40rem){.hero svg{transform:translateX(-68%)}.hero{padding:9rem 0 13rem;min-height:0}.hero p{font-size:1.1rem}main{padding:3.25rem 0 4rem}}
+@media(prefers-reduced-motion:reduce){.window{animation:none}html{scroll-behavior:auto}}
